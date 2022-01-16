@@ -13,5 +13,3 @@ Mossflower TW is a fan-made, total conversion mod for Medieval 2: Total War, bas
 It outlines a design philosophy I intend to follow while making Mossflower: TW and what I'd expect from any future contributors. It encompasses core ideas, development strategy, graphic design, music and sound design and gameplay features. Expect all these to change as the mod evolves.
 ## Factions overview
 This section outlines basic concepts and details behind various factions that will be playable in Mossflower:TW.
-### Redwall
-A peaceful community of mice 
